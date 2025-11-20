@@ -87,6 +87,25 @@ The application currently listens for two types of cache events:
 
 When these events occur, the application logs the key of the affected cache entry at the DEBUG level.
 
+## Cache Configuration
+```json
+{
+  "temp-user-cache": {
+    "replicated-cache": {
+      "mode": "SYNC",
+      "statistics": true,
+      "encoding": {
+        "media-type": "text/plain"
+      },
+      "expiration": {
+        "lifespan": "-1",
+        "max-idle": "5000"
+      }
+    }
+  }
+}
+```
+
 ## Adding Data
 ![Creating new cache in Infinispan Web Console](images/create-new-cache-1.png)
 *Screenshot: Creating a new cache through Infinispan Web Console*
